@@ -1,0 +1,13 @@
+{
+  "name": "jobdad",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Jobdad MERN job platform",
+  "scripts": {
+    "install:all": "npm --prefix frontend install && npm --prefix backend install",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "check": "npm --prefix frontend run check && npm --prefix backend run check",
+    "test": "npm --prefix backend test"
+  }
+}
